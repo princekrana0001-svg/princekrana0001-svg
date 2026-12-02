@@ -4,6 +4,12 @@
 
 I turn ideas into practical software — exploring intelligent systems, computer vision and applications that solve real problems.
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/animated-banner.gif" width="100%" alt="Animated Prince Rana developer banner" />
+
+</div>
+
 [Open my animated portfolio](https://princekrana0001-svg.github.io/princekrana0001-svg/) · [GitHub](https://github.com/princekrana0001-svg) · [LinkedIn](https://www.linkedin.com/in/prince-rana-6a42492a1) · [Email me](mailto:princekrana0001@gmail.com)
 
 ---
@@ -38,7 +44,38 @@ I'm **Prince Rana**, a B.Tech student focused on **Artificial Intelligence & Mac
 
 ## GitHub activity
 
-My contribution calendar and repository activity are available directly on [my GitHub profile](https://github.com/princekrana0001-svg). I prefer keeping this README lightweight and readable, with no embedded image widgets.
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+**PROFILE STATISTICS**
+
+<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/stats.svg" width="100%" alt="GitHub profile statistics" />
+
+</td>
+<td width="50%" align="center" valign="top">
+
+**MOST USED LANGUAGES**
+
+<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/top-langs.svg" width="100%" alt="Most used programming languages" />
+
+</td>
+</tr>
+</table>
+
+**CONTRIBUTION SNAKE**
+
+<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/contribution-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
+
+**DEVELOPER TERMINAL**
+
+<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/terminal-animation.gif" width="100%" alt="Animated developer terminal" />
+
+</div>
+
+My contribution visuals are generated and refreshed automatically through GitHub Actions. The city/heatmap visual stays removed; the snake remains the contribution animation.
 
 ## Beyond the code
 
