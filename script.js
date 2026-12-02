@@ -49,6 +49,42 @@
     }, 3200);
   }
 
+  const progressBar = document.getElementById("scroll-progress-bar");
+  const navLinks = Array.from(document.querySelectorAll("nav a"));
+  const sections = navLinks.map((link) => document.querySelector(link.getAttribute("href"))).filter(Boolean);
+
+  function updateScrollUI() {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+    if (progressBar) progressBar.style.width = progress + "%";
+  }
+  window.addEventListener("scroll", updateScrollUI, { passive: true });
+  updateScrollUI();
+
+  if ("IntersectionObserver" in window && sections.length) {
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          navLinks.forEach((link) => {
+            const active = link.getAttribute("href") === "#" + entry.target.id;
+            link.classList.toggle("active", active);
+            if (active) link.setAttribute("aria-current", "location");
+            else link.removeAttribute("aria-current");
+          });
+        }
+      });
+    }, { rootMargin: "-25% 0px -60% 0px" });
+    sections.forEach((section) => sectionObserver.observe(section));
+  }
+
+  document.querySelectorAll(".project-card").forEach((card) => {
+    card.addEventListener("pointermove", (event) => {
+      const bounds = card.getBoundingClientRect();
+      card.style.setProperty("--mx", (event.clientX - bounds.left) + "px");
+      card.style.setProperty("--my", (event.clientY - bounds.top) + "px");
+    });
+  });
+
   const year = document.getElementById("year");
   year.textContent = new Date().getFullYear();
 
