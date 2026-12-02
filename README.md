@@ -125,30 +125,36 @@ A shop-management project exploring data handling and database-backed workflows.
 
 <div align="center">
 
-<img height="165" src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/stats.svg" alt="GitHub statistics card" />
-<img height="165" src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/top-langs.svg" alt="Top programming languages card" />
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
 
-<img height="165" src="https://streak-stats.demolab.com/?user=princekrana0001-svg&theme=dark&hide_border=true&background=0d1117&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak card" />
+**PROFILE STATISTICS**
 
-### 🏙️ The Contribution City
+<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/stats.svg" width="100%" alt="GitHub profile statistics" />
 
-*Every building represents a day of coding. Taller towers mean more contributions.*
+</td>
+<td width="50%" align="center" valign="top">
 
-<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/contribution-city.svg" width="100%" alt="Isometric 3D GitHub contribution city with live contribution statistics" />
+**MOST USED LANGUAGES**
 
-### ⚡ Neon Contribution Heatmap
+<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/top-langs.svg" width="100%" alt="Most used programming languages" />
 
-*The same year of activity, viewed as a glowing daily heatmap.*
+</td>
+</tr>
+</table>
 
-<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/contribution-heatmap.svg" width="100%" alt="Neon cyan GitHub contribution heatmap for the last 52 weeks" />
+**CONTRIBUTION STREAK**
+
+<img src="https://streak-stats.demolab.com/?user=princekrana0001-svg&theme=dark&hide_border=true&background=0d1117&ring=00b8d9&fire=00b8d9&currStreakLabel=00b8d9&sideLabels=c9d1d9&dates=8b949e" width="78%" alt="GitHub contribution streak" />
+
+---
 
 ### 🐍 Contribution Snake
 
-*My GitHub contribution calendar, brought to life in neon cyan.*
+*Consistency, one contribution at a time.*
 
 <img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/contribution-snake.svg" width="100%" alt="Animated neon cyan GitHub contribution snake" />
-
-<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/github-metrics.svg" width="98%" alt="GitHub activity and contribution metrics" />
 
 </div>
 
