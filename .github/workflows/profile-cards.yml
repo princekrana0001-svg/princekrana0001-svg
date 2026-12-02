@@ -1,5 +1,9 @@
 name: Generate local profile cards
 
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
 on:
   workflow_dispatch:
   schedule:
@@ -31,4 +35,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/stats.svg profile/top-langs.svg
           git commit -m "Update local GitHub profile cards" || exit 0
+          git pull --rebase origin main
           git push
