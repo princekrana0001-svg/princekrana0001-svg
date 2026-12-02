@@ -33,11 +33,11 @@ jobs:
 
       - name: Publish snake to profile repository
         run: |
-          mkdir -p profile
-          cp dist/contribution-snake.svg profile/contribution-snake.svg
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          mkdir -p profile
+          cp dist/contribution-snake.svg profile/contribution-snake.svg
           git add profile/contribution-snake.svg
           git commit -m "Update neon contribution snake" || exit 0
-          git pull --rebase origin main
           git push
