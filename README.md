@@ -123,12 +123,12 @@ A shop-management project exploring data handling and database-backed workflows.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=princekrana0001-svg&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics card" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=princekrana0001-svg&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9" alt="Top programming languages card" />
+<img height="165" src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/stats.svg" alt="GitHub statistics card" />
+<img height="165" src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/top-langs.svg" alt="Top programming languages card" />
 
 <img height="165" src="https://streak-stats.demolab.com/?user=princekrana0001-svg&theme=dark&hide_border=true&background=0d1117&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak card" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=princekrana0001-svg&bg_color=0d1117&color=c9d1d9&line=00d4ff&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="98%" alt="Contribution activity graph" />
+<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/github-metrics.svg" width="98%" alt="GitHub activity and contribution metrics" />
 
 </div>
 
