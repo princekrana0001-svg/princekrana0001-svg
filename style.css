@@ -43,3 +43,37 @@ nav a.active{color:var(--text)}
 .footer{border-top:1px solid #ffffff0b}
 @media(max-width:800px){.topbar{padding-inline:24px}.nav-actions{gap:0}.nav-cta{display:none}.hero-microstats{max-width:100%}}
 @media(max-width:560px){.topbar{padding-inline:16px}.hero-microstats{gap:11px}.hero-microstats span{font-size:7px}.console-path-state{display:none}.console-mini-grid{font-size:7px}.hero{padding-top:55px}}
+
+
+/* Accent refresh only — preserve the existing midnight background, grid and layout */
+:root{
+  --cyan:#B39AFF;
+  --blue:#75DCC4;
+  --line:#2c3150;
+}
+.wordmark span{color:#B39AFF}
+.eyebrow,.prompt,.project-number,.card-arrow,.social-row a span,.footer a,
+.ticker-track b,.principles>div>span,.activity-panel>a,.nav-cta{color:#B39AFF}
+.eyebrow-line{background:#B39AFF}
+.gradient-text{background:linear-gradient(100deg,#F4F0FF 4%,#B39AFF 48%,#75DCC4 96%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.typing-cursor,.block-cursor{background:#75DCC4}
+.button-primary{background:#B39AFF;color:#130E25}
+.button-primary:hover{background:#C9B9FF}
+.button-quiet:hover,.button-outline:hover,.nav-cta:hover{border-color:#B39AFF}
+.project-card:hover{border-color:#8F7CE0}
+.project-card:hover h3{color:#C6B4FF}
+.stack-list b:hover{color:#B39AFF;border-color:#B39AFF}
+.activity-bars i{background:linear-gradient(#75DCC4,#286B65)}
+.activity-live{color:#75DCC4}
+.status-dot,.console-live b,.activity-live i{background:#75DCC4;box-shadow:0 0 0 4px #75DCC41c}
+.console-live{color:#75DCC4}
+.console-dots i:last-child{background:#75DCC4}
+.scroll-note span{background:linear-gradient(#B39AFF,transparent)}
+.scroll-progress span{background:linear-gradient(90deg,#B39AFF,#75DCC4);box-shadow:0 0 12px #B39AFF80}
+.nav-cta{border-color:#B39AFF55}
+.nav-cta:hover{background:#B39AFF12;border-color:#B39AFF}
+.hero-console{border-color:#514778}
+.hero-console::before{background:linear-gradient(115deg,transparent 20%,#B39AFF12 42%,transparent 62%)}
+.hero-copy::before{border-color:#B39AFF18;box-shadow:0 0 0 24px #B39AFF08,0 0 0 48px #75DCC406}
+.activity-panel::after{border-color:#75DCC425;box-shadow:0 0 0 22px #75DCC408,0 0 0 44px #B39AFF06}
+.contact-inner::before{border-color:#B39AFF12;box-shadow:0 0 0 30px #B39AFF07,0 0 0 60px #75DCC405}
