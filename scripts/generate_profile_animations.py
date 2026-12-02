@@ -69,7 +69,7 @@ for frame in range(42):
     d = ImageDraw.Draw(im)
     d.rounded_rectangle((2, 2, 898, 203), radius=13, fill=(10, 22, 38, 255), outline=(0, 120, 155, 255), width=2)
     d.rounded_rectangle((3, 3, 897, 35), radius=12, fill=(15, 34, 53, 255))
-    for i, col in enumerate(((255, 95, 86), (255, 189, 46), (39, 201, 63))):
+    for i, col in enumerate(((105, 125, 145), (125, 148, 166), (0, 170, 205))):
         x = 22 + i * 19
         d.ellipse((x-5, 14, x+5, 24), fill=col)
     d.text((90, 10), "prince@developer-workshop  —  terminal", font=font(12), fill=(*MUTED, 255))
@@ -85,6 +85,12 @@ for frame in range(42):
     # Blinking cursor follows last visible text
     if frame % 2 == 0:
         d.rectangle((28 + (frame * 7) % 820, 184, 38 + (frame * 7) % 820, 187), fill=(*CYAN, 255))
-    frames.append(im.convert("P", palette=Image.Palette.ADAPTIVE, colors=128))
-frames[0].save(OUT / "terminal-animation.gif", save_all=True, append_images=frames[1:], duration=110, loop=0, optimize=True, disposal=2)
+    frames.append(im.convert("RGB"))
+# Use one shared palette across every frame to prevent colour flicker and palette corruption.
+palette_source = Image.new("RGB", (900, 205 * len(frames)))
+for index, frame_image in enumerate(frames):
+    palette_source.paste(frame_image, (0, index * 205))
+shared_palette = palette_source.quantize(colors=128, method=Image.Quantize.MEDIANCUT)
+terminal_frames = [frame_image.quantize(palette=shared_palette, dither=Image.Dither.NONE) for frame_image in frames]
+terminal_frames[0].save(OUT / "terminal-animation.gif", save_all=True, append_images=terminal_frames[1:], duration=110, loop=0, optimize=True, disposal=2)
 print("Generated animated-banner.gif and terminal-animation.gif")
