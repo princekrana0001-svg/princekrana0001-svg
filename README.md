@@ -123,14 +123,14 @@ A shop-management project exploring data handling and database-backed workflows.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=princekrana0001-svg&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9&rank_icon=github" alt="Prince's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=princekrana0001-svg&layout=compact&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9" alt="Most used languages" />
+**The work is in the commits.**
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=princekrana0001-svg&hide_border=true&background=0d1117&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=princekrana0001-svg&bg_color=0d1117&color=c9d1d9&line=00d4ff&point=ffffff&area=true&hide_border=true" width="98%" alt="Contribution graph" />
+[![View my repositories](https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-00bcd4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/princekrana0001-svg?tab=repositories)
+[![View contributions](https://img.shields.io/badge/VIEW-CONTRIBUTION%20HISTORY-102a43?style=for-the-badge&logo=github&logoColor=white)](https://github.com/princekrana0001-svg)
 
 </div>
+
+GitHub displays your contribution calendar directly on your profile page, below this README. Visit the [contribution activity](https://github.com/princekrana0001-svg) to see the live calendar and activity.
 
 ---
 
