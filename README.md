@@ -128,6 +128,12 @@ A shop-management project exploring data handling and database-backed workflows.
 
 <img height="165" src="https://streak-stats.demolab.com/?user=princekrana0001-svg&theme=dark&hide_border=true&background=0d1117&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak card" />
 
+### 🐍 Contribution Snake
+
+*My GitHub contributions, brought to life in neon cyan.*
+
+<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/contribution-snake.svg" width="100%" alt="Animated neon cyan GitHub contribution snake" />
+
 <img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/github-metrics.svg" width="98%" alt="GitHub activity and contribution metrics" />
 
 </div>
