@@ -1,12 +1,13 @@
 name: GitHub Profile Metrics
 
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
 on:
   schedule:
     - cron: "17 0 * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
 
 permissions:
   contents: write
