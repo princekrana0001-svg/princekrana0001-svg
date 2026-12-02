@@ -4,6 +4,8 @@
 
 <br/>
 
+<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/animated-banner.gif" width="100%" alt="Animated neon cyan Prince Rana developer banner" />
+
 ### AI / ML Explorer · Python Developer · Builder
 
 *Curious mind. Practical projects. Constant iteration.*
@@ -141,6 +143,12 @@ A shop-management project exploring data handling and database-backed workflows.
 ---
 
 ## 05 — Beyond the code
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/terminal-animation.gif" width="100%" alt="Animated developer terminal showing current focus and build status" />
+
+</div>
 
 When I'm away from the editor, you'll probably find me following **Formula 1**, exploring creative ideas, or thinking about the next thing to build.
 
