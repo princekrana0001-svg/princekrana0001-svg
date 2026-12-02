@@ -1,65 +1,89 @@
 <div align="center">
 
-# PRINCE RANA
+# Hey, I'm Prince Rana 👋
 
-### AI / ML STUDENT · PYTHON DEVELOPER · BUILDER
+### Applied AI · Python Development · Computer Vision
 
-*I turn curiosity into practical software — exploring intelligent systems, computer vision and useful digital experiences.*
+**I build practical software, explore intelligent systems, and turn curious ideas into working projects.**
 
-[**Portfolio ↗**](https://princekrana0001-svg.github.io/princekrana0001-svg/) &nbsp;·&nbsp; [**LinkedIn ↗**](https://www.linkedin.com/in/prince-rana-6a42492a1) &nbsp;·&nbsp; [**Email ↗**](mailto:princekrana0001@gmail.com) &nbsp;·&nbsp; [**Repositories ↗**](https://github.com/princekrana0001-svg?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-9B87F5?style=for-the-badge&logo=vercel&logoColor=white)](https://princekrana0001-svg.github.io/princekrana0001-svg/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-rana-6a42492a1)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-D97757?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princekrana0001@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/princekrana0001-svg?tab=repositories)
 
-<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/animated-banner.gif" width="100%" alt="Animated Prince Rana developer banner" />
+<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/animated-banner.gif" width="100%" alt="Prince Rana animated developer banner" />
 
 </div>
 
 ---
 
-## 01 — A little about me
+## 01 / Who's behind the code?
 
-I'm **Prince Rana**, a B.Tech student focused on **Artificial Intelligence & Machine Learning**. I like understanding how things work under the hood, then using that knowledge to build something useful.
+I'm **Prince Rana**, a B.Tech student focused on **Artificial Intelligence & Machine Learning**. I enjoy understanding how technology works under the hood and using that knowledge to create useful applications.
 
-- Exploring AI/ML, computer vision and intelligent applications
+- Currently exploring AI/ML, computer vision and intelligent applications
 - Building with Python, SQL, Flask, FastAPI and web technologies
-- Interested in automation, real-world problem solving and thoughtful interfaces
-- Learning through building, testing, debugging and refining
+- Interested in automation, practical problem-solving and thoughtful UI
+- My favourite workflow: **learn → experiment → build → improve**
 
-> **My approach:** Learn deeply. Build thoughtfully. Improve continuously.
+> *Not just collecting technologies — learning to make them useful.*
 
-## 02 — Selected work
+## 02 / My technology palette
 
-| Project | What I'm building | Core stack |
+<div align="center">
+
+**LANGUAGES**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**FRAMEWORKS & DATA**
+
+![Flask](https://img.shields.io/badge/Flask-222222?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**TOOLS**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
+
+## 03 / Selected builds
+
+| Project | What it does | Built with |
 |:--|:--|:--|
-| [**ObjectVision AI ↗**](https://github.com/princekrana0001-svg/CodeAlpha_ObjectVisionAI) | Real-time object detection and multi-object tracking with a live dashboard | Python · YOLO · OpenCV · SORT · Flask |
-| [**IntelliFAQ ↗**](https://github.com/princekrana0001-svg/CodeAlpha_IntelliFAQ) | FAQ chatbot that uses semantic search to retrieve relevant answers | Python · Flask · Sentence Transformers · SQLite |
+| [**ObjectVision AI ↗**](https://github.com/princekrana0001-svg/CodeAlpha_ObjectVisionAI) | Real-time object detection and multi-object tracking dashboard | Python · YOLO · OpenCV · SORT · Flask |
+| [**IntelliFAQ ↗**](https://github.com/princekrana0001-svg/CodeAlpha_IntelliFAQ) | FAQ chatbot with semantic search for relevant answers | Python · Flask · Sentence Transformers · SQLite |
 | [**Branguard ↗**](https://github.com/princekrana0001-svg/Branguard) | Brand-safety and review workflow with evidence-grounded checks | Python · FastAPI · Flutter · PostgreSQL |
-| [**BloodBridge ↗**](https://github.com/princekrana0001-svg/BloodBridge) | Blood-bank and donor coordination project — currently under rebuild | Backend · Security · Data integrity |
+| [**BloodBridge ↗**](https://github.com/princekrana0001-svg/BloodBridge) | Blood-bank and donor coordination project — under rebuild | Backend · Security · Data integrity |
 | [**APEX F1 Blog ↗**](https://github.com/princekrana0001-svg/APEX-F1blog) | Formula 1 themed frontend experience | HTML · CSS · JavaScript |
 | [**Shop Management ↗**](https://github.com/princekrana0001-svg/Shop-Management-System) | Shop management and database-backed workflows | Python · MySQL |
 
-## 03 — Tools I work with
-
-| Area | Technologies |
-|:--|:--|
-| **Languages** | Python · SQL · JavaScript · HTML5 · CSS3 |
-| **Frameworks & data** | Flask · FastAPI · OpenCV · SQLite · MySQL · PostgreSQL |
-| **Workflow** | Git · GitHub · VS Code |
-
-## 04 — GitHub activity
+## 04 / GitHub activity
 
 <div align="center">
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="50%" align="center" valign="middle">
 
-**DEVELOPER STATS**
+**DEVELOPER SNAPSHOT**
 
-<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/stats.svg" width="100%" alt="GitHub profile statistics" />
+<img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/stats.svg" width="100%" alt="Prince Rana GitHub statistics" />
 
 </td>
-<td width="50%" align="center" valign="top">
+<td width="50%" align="center" valign="middle">
 
-**LANGUAGE MIX**
+**LANGUAGE FOOTPRINT**
 
 <img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/top-langs.svg" width="100%" alt="Most used programming languages" />
 
@@ -67,34 +91,32 @@ I'm **Prince Rana**, a B.Tech student focused on **Artificial Intelligence & Mac
 </tr>
 </table>
 
-**THE CONTRIBUTION SNAKE**
+### The contribution trail
 
 <img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/contribution-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
 
-**A PEEK INTO MY WORKFLOW**
+### A little terminal energy
 
 <img src="https://raw.githubusercontent.com/princekrana0001-svg/princekrana0001-svg/main/profile/terminal-animation.gif" width="100%" alt="Animated developer terminal" />
 
 </div>
 
-*Profile visuals are generated and refreshed by GitHub Actions. The contribution snake is the only contribution animation here.*
+*These profile visuals refresh through GitHub Actions. The snake is the contribution animation; no city or heatmap widget is included.*
 
-## 05 — Beyond the editor
+## 05 / Outside the editor
 
-When I'm away from code, you'll probably find me following **Formula 1**, exploring creative ideas or thinking about the next thing to build.
+When I'm away from code, you'll probably find me following **Formula 1**, exploring creative ideas or thinking about what to build next.
 
-## 06 — Let's connect
+## 06 / Let's make something useful
 
-If you're working on something interesting, have an idea to exchange or want to collaborate, feel free to reach out.
-
-- **LinkedIn:** [prince-rana-6a42492a1](https://www.linkedin.com/in/prince-rana-6a42492a1)
-- **Email:** [princekrana0001@gmail.com](mailto:princekrana0001@gmail.com)
-- **Portfolio:** [princekrana0001-svg.github.io/princekrana0001-svg](https://princekrana0001-svg.github.io/princekrana0001-svg/)
-
----
+Have an interesting idea, project or opportunity? I'd be happy to connect.
 
 <div align="center">
 
-*DESIGNED WITH CURIOSITY · BUILT WITH CODE · IMPROVED ONE COMMIT AT A TIME*
+[![LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-9B87F5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-rana-6a42492a1)
+[![Email](https://img.shields.io/badge/DROP_AN_EMAIL-Contact-D97757?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princekrana0001@gmail.com)
+[![Portfolio](https://img.shields.io/badge/EXPLORE-Portfolio-2D9C83?style=for-the-badge&logo=vercel&logoColor=white)](https://princekrana0001-svg.github.io/princekrana0001-svg/)
+
+*Curiosity is the starting point. Building is the proof.*
 
 </div>
