@@ -6,6 +6,8 @@
 
 **I build practical software, explore intelligent systems, and turn curious ideas into working projects.**
 
+<sub>PROFILE UPDATED · 03 DECEMBER 2026</sub>
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-9B87F5?style=for-the-badge&logo=vercel&logoColor=white)](https://princekrana0001-svg.github.io/princekrana0001-svg/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-rana-6a42492a1)
 [![Email](https://img.shields.io/badge/Email-Say_Hello-D97757?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princekrana0001@gmail.com)
@@ -22,6 +24,7 @@
 I'm **Prince Rana**, a B.Tech student focused on **Artificial Intelligence & Machine Learning**. I enjoy understanding how technology works under the hood and using that knowledge to create useful applications.
 
 - Currently exploring AI/ML, computer vision and intelligent applications
+- Currently developing **Acadex**, a student performance intelligence platform for academic score prediction, risk analysis and explainable ML insights
 - Building with Python, SQL, Flask, FastAPI and web technologies
 - Interested in automation, practical problem-solving and thoughtful UI
 - My favourite workflow: **learn → experiment → build → improve**
@@ -59,8 +62,9 @@ I'm **Prince Rana**, a B.Tech student focused on **Artificial Intelligence & Mac
 
 ## 03 / Selected builds
 
-| Project | What it does | Built with |
+| Project | What it does | Built with / status |
 |:--|:--|:--|
+| [**Acadex ↗**](https://github.com/princekrana0001-svg/ACADEX) | Student performance intelligence platform for score prediction, academic risk analysis, explainable ML insights and educational analytics | In development |
 | [**ObjectVision AI ↗**](https://github.com/princekrana0001-svg/CodeAlpha_ObjectVisionAI) | Real-time object detection and multi-object tracking dashboard | Python · YOLO · OpenCV · SORT · Flask |
 | [**IntelliFAQ ↗**](https://github.com/princekrana0001-svg/CodeAlpha_IntelliFAQ) | FAQ chatbot with semantic search for relevant answers | Python · Flask · Sentence Transformers · SQLite |
 | [**Branguard ↗**](https://github.com/princekrana0001-svg/Branguard) | Brand-safety and review workflow with evidence-grounded checks | Python · FastAPI · Flutter · PostgreSQL |
