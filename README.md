@@ -2,11 +2,11 @@
 
 # Hey, I'm Prince Rana 👋
 
-### Applied AI · Python Development · Computer Vision
+### AI/ML · Python Development · Web Engineering
 
 **I build practical software, explore intelligent systems, and turn curious ideas into working projects.**
 
-<sub>PROFILE UPDATED · 03 DECEMBER 2026</sub>
+<sub>PROFILE UPDATED · 09 DECEMBER 2026</sub>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-9B87F5?style=for-the-badge&logo=vercel&logoColor=white)](https://princekrana0001-svg.github.io/princekrana0001-svg/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-rana-6a42492a1)
@@ -23,9 +23,10 @@
 
 I'm **Prince Rana**, a B.Tech student focused on **Artificial Intelligence & Machine Learning**. I enjoy understanding how technology works under the hood and using that knowledge to create useful applications.
 
-- Currently exploring AI/ML, computer vision and intelligent applications
-- Currently developing **Acadex**, a student performance intelligence platform for academic score prediction, risk analysis and explainable ML insights
-- Building with Python, SQL, Flask, FastAPI and web technologies
+- Currently building **BriefReady**, a deployed web app that turns ambiguous client requests into evidence-backed project briefs
+- Developing **Acadex**, a student performance intelligence platform exploring academic prediction, risk analysis and explainable ML
+- Building with Python, SQL, Flask, FastAPI and modern web technologies
+- Exploring frontend engineering, local-first applications, PWA workflows and software testing
 - Interested in automation, practical problem-solving and thoughtful UI
 - My favourite workflow: **learn → experiment → build → improve**
 
@@ -52,10 +53,11 @@ I'm **Prince Rana**, a B.Tech student focused on **Artificial Intelligence & Mac
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-**TOOLS**
+**TOOLS & WORKFLOWS**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
@@ -64,7 +66,8 @@ I'm **Prince Rana**, a B.Tech student focused on **Artificial Intelligence & Mac
 
 | Project | What it does | Built with / status |
 |:--|:--|:--|
-| [**Acadex ↗**](https://github.com/princekrana0001-svg/ACADEX) | Student performance intelligence platform for score prediction, academic risk analysis, explainable ML insights and educational analytics | In development |
+| [**BriefReady ↗**](https://github.com/princekrana0001-svg/Code_Crafters) · [Live demo ↗](https://code-crafters-alpha-ruby.vercel.app/) | Team hackathon project that converts ambiguous client messages into evidence-backed briefs, clarification questions, exclusion lists and scope-drift checks. Local-first PWA with shareable full-state links. | HTML · CSS · JavaScript · PWA · Vercel · **Live** · 87/87 tests passing |
+| [**Acadex ↗**](https://github.com/princekrana0001-svg/ACADEX) | Student performance intelligence platform for score prediction, academic risk analysis, explainable ML insights and educational analytics. Product requirements and 13-screen design direction documented. | AI/ML product design · **In development** |
 | [**ObjectVision AI ↗**](https://github.com/princekrana0001-svg/CodeAlpha_ObjectVisionAI) | Real-time object detection and multi-object tracking dashboard | Python · YOLO · OpenCV · SORT · Flask |
 | [**IntelliFAQ ↗**](https://github.com/princekrana0001-svg/CodeAlpha_IntelliFAQ) | FAQ chatbot with semantic search for relevant answers | Python · Flask · Sentence Transformers · SQLite |
 | [**Branguard ↗**](https://github.com/princekrana0001-svg/Branguard) | Brand-safety and review workflow with evidence-grounded checks | Python · FastAPI · Flutter · PostgreSQL |
